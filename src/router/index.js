@@ -4,13 +4,17 @@ import AboutView from '../views/AboutView.vue'
 import AccessDenied from '../views/AccessDenied.vue'
 import FirebaseSigninView from '../views/FirebaseSigninView.vue'
 import FirebaseRegisterView from '../views/FirebaseRegisterView.vue'
+import AddBookView from '../views/AddBookView.vue'
+import ViewBooksView from '../views/ViewBooksView.vue'
 
 const routes = [
   { path: '/', name: 'home', component: HomeView },
   { path: '/about', name: 'about', component: AboutView },
   { path: '/accessdenied', name: 'accessdenied', component: AccessDenied },
   { path: '/FireLogin', name: 'FireLogin', component: FirebaseSigninView },
-  { path: '/FireRegister', name: 'FireRegister', component: FirebaseRegisterView }
+  { path: '/FireRegister', name: 'FireRegister', component: FirebaseRegisterView },
+  { path: '/addbook', name: 'addbook', component: AddBookView },
+  { path: '/viewbooks', name: 'viewbooks', component: ViewBooksView }
 ]
 
 const router = createRouter({

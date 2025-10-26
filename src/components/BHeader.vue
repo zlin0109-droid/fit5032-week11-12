@@ -17,6 +17,14 @@
         <li class="nav-item">
           <router-link to="/FireRegister" class="nav-link active">Register</router-link>
         </li>
+
+        <!-- ✅ Week 8: Firestore 功能导航 -->
+        <li class="nav-item">
+          <router-link to="/addbook" class="nav-link active">Add Book</router-link>
+        </li>
+        <li class="nav-item">
+          <router-link to="/viewbooks" class="nav-link active">View Books</router-link>
+        </li>
       </ul>
     </header>
   </div>
@@ -29,11 +37,15 @@
 .nav-pills {
   display: flex;
   gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
 }
 .nav-link {
   color: #007bff;
+  font-weight: 500;
 }
 .nav-link:hover {
   color: #0056b3;
+  text-decoration: underline;
 }
 </style>
