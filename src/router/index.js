@@ -6,6 +6,9 @@ import FirebaseSigninView from '../views/FirebaseSigninView.vue'
 import FirebaseRegisterView from '../views/FirebaseRegisterView.vue'
 import AddBookView from '../views/AddBookView.vue'
 import ViewBooksView from '../views/ViewBooksView.vue'
+import GetBookCountView from '../views/GetBookCountView.vue'
+import CountBookAPI from '../views/CountBookAPI.vue'
+import WeatherView from '../views/WeatherView.vue'
 
 const routes = [
   { path: '/', name: 'home', component: HomeView },
@@ -14,7 +17,10 @@ const routes = [
   { path: '/FireLogin', name: 'FireLogin', component: FirebaseSigninView },
   { path: '/FireRegister', name: 'FireRegister', component: FirebaseRegisterView },
   { path: '/addbook', name: 'addbook', component: AddBookView },
-  { path: '/viewbooks', name: 'viewbooks', component: ViewBooksView }
+  { path: '/viewbooks', name: 'viewbooks', component: ViewBooksView },
+  { path: '/GetBookCount', name: 'GetBookCount', component: GetBookCountView },
+  { path: '/CountBookAPI', name: 'CountBookAPI', component: CountBookAPI },
+  { path: '/WeatherView', name: 'WeatherView', component: WeatherView }
 ]
 
 const router = createRouter({
